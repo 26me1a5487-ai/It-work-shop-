@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramachandran College of Engineering</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #222;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(120deg, #102b50, #2874a6);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ffc857;
+    color: #102b50;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #102b50;
+    margin-bottom: 25px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.course {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.course h3 {
+    color: #2874a6;
+    margin-bottom: 10px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.admission {
+    background: #e4edf7;
+}
+
+.contact {
+    background: #102b50;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+footer {
+    background: #091a30;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>RCE College</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#admission">Admissions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to Ramachandran College of Engineering</h1>
+    <p>Learn Today, Lead Tomorrow</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our College</h2>
+    <p>
+        Ramachandran College of Engineering is dedicated
+        to providing quality education and developing
+        technical skills among students. Our goal is to
+        prepare students for a successful future through
+        knowledge, innovation and practical learning.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="courses">
+        <div class="course">
+            <h3>CSE</h3>
+            <p>Computer Science and Engineering</p>
+        </div>
+
+        <div class="course">
+            <h3>AI & ML</h3>
+            <p>Artificial Intelligence and Machine Learning</p>
+        </div>
+
+        <div class="course">
+            <h3>ECE</h3>
+            <p>Electronics and Communication Engineering</p>
+        </div>
+
+        <div class="course">
+            <h3>EEE</h3>
+            <p>Electrical and Electronics Engineering</p>
+        </div>
+    </div>
+</section>
+
+<section class="admission" id="admission">
+    <h2>Admissions Open</h2>
+    <p>Start your engineering journey with us!</p>
+    <br>
+    <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Ramachandran College of Engineering</p>
+    <p>Email: info@college.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Location: Andhra Pradesh, India</p>
+</section>
+
+                              
+<footer>
+    <p>© 2026 Ramachandran College of Engineering</p>
+    <p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+                                
