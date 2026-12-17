@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software Requirements</title>
+</head>
+<body>
+
+    <h1>Software Requirements</h1>
+
+    <h2>Hardware Requirements</h2>
+    <ul>
+        <li>Processor: Intel Core i3</li>
+        <li>RAM: 4 GB</li>
+        <li>Hard Disk: 500 GB</li>
+        <li>Monitor</li>
+        <li>Keyboard and Mouse</li>
+    </ul>
+
+    <h2>Software Requirements</h2>
+    <ul>
+        <li>Operating System: Windows 10</li>
+        <li>Web Browser: Google Chrome</li>
+        <li>Code Editor: Visual Studio Code</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+</body>
+</html>
